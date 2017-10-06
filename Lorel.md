@@ -1,4 +1,4 @@
-Welcome to the lorel wiki!
+Welcome to the _**lorel**_ wiki!
 Lorel is group of javascript plugins.
 Currently it has only Popup plugin in ready state.
 Following are in line up to follow:
